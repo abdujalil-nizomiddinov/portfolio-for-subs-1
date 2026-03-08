@@ -1,0 +1,11 @@
+@import "tailwindcss";
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  user-select: none;
+}
+body {
+  min-width: 410px;
+  max-width: 1440px;
+}
