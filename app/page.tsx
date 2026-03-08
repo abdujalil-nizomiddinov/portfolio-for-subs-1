@@ -58,7 +58,7 @@ export default function Portfolio() {
     : "--:--:--";
 
   return (
-    <main className="relative min-h-screen text-white selection:bg-cyan-500 overflow-x-hidden ">
+    <main className="relative min-h-screen text-white selection:bg-cyan-500 overflow-x-hidden max-[410px]:pb-25 ">
       {/* Profile Image */}
       <motion.div
         className="fixed max-[600px]:hidden top-10 left-10 z-50 group"
